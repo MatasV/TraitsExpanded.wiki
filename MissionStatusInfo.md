@@ -2,4 +2,4 @@
 
 ***
 # Properties
-* `Campaign CurrentCampaign`: the current campaign.
+* `Mission CurrentMission`: the current mission.
